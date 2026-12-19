@@ -1,0 +1,2 @@
+# AOF mod
+This repository contains a Claude Code mod for the Agent Orchestrator Framework. The purpose of this mod is to provide a way to track and inspect the work performed by the orchestrator and the sub agents.
