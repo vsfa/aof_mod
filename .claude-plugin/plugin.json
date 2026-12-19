@@ -1,0 +1,1 @@
+{ "name": "aof-ledger-panel", "version": "0.1.0", "description": "Pane listing the AOF subagents ledger with task status; click a task to see its sub_agents_memory details", "types": "./types/index.d.ts" }
